@@ -1,91 +1,91 @@
 {
- "collected_at": "2026-11-23T04:55:09",
+ "collected_at": "2026-11-30T05:21:40",
  "arxiv": {
   "status": "ok:12",
   "papers": [
    {
-    "title": "Budgeted Subset Selection with a Transferable Learned Value Model",
-    "date": "2026-11-20",
-    "authors": "Jade Lejeune Herman, Johan A. K. Suykens, Peter Goos",
-    "summary": "Subset selection is a fundamental task in machine learning, statistics and combinatorial optimisation, with applications in active learning, band selection, input selection and experimental design. Th",
-    "link": "https://arxiv.org/abs/2611.27751v1"
+    "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
+    "date": "2026-11-27",
+    "authors": "Abdulkadir Gokce, Yingtian Tang, Martin Schrimpf",
+    "summary": "Task-optimized neural networks are the leading in-silico models of sensory cortex, yet the field lacks a unified understanding of which modeling choices drive improved brain alignment. Prior NeuroAI w",
+    "link": "https://arxiv.org/abs/2611.36740v1"
    },
    {
-    "title": "RoSci: Exploring Robustness in Science VLMs",
-    "date": "2026-11-20",
-    "authors": "Junying Wang, Yijin Guo, Yalun Wu",
-    "summary": "Recent advancements in Vision-Language Models (VLMs) enable significant progress in scientific tasks. However, these models are generally assumed to be presented with complete and accurate information",
-    "link": "https://arxiv.org/abs/2611.27750v1"
+    "title": "Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data",
+    "date": "2026-11-26",
+    "authors": "Yu-Xiang Lin, Hung-yi Lee",
+    "summary": "Recent post-training methods have explored ways to improve the audio understanding of large audio language models, but they typically rely on real audio corpora or external models such as audio synthe",
+    "link": "https://arxiv.org/abs/2611.36734v1"
    },
    {
-    "title": "Shared Understanding in Human-AI Teams: Coordination Continuity in Evolving Work",
-    "date": "2026-11-20",
-    "authors": "Siân Lindley, Britta Burlin, Christian Poelitz",
-    "summary": "People are increasingly working with AI agents as part of extended, asynchronous workflows. In these settings, shared access to information does not guarantee a shared basis for action: goals, plans, ",
-    "link": "https://arxiv.org/abs/2611.27746v1"
+    "title": "Eight weeks of stealth AI persuasion has little effect on political views: A field experiment",
+    "date": "2026-11-26",
+    "authors": "Yamil R. Velez, Julian Nikolovski, Joshua L. Kalla",
+    "summary": "Many fear that artificial intelligence chatbots could undermine democracy by persuading their users, but existing evidence comes largely from survey experiments in which participants are assigned to h",
+    "link": "https://arxiv.org/abs/2611.36730v1"
    },
    {
-    "title": "Can Vision-Language Models Synthesize Executable Game-Playing Programs?",
-    "date": "2026-11-20",
-    "authors": "Yao Tong, Jiaxin Qi, Dingyu Zhang",
-    "summary": "Recent advances in vision-language models (VLMs) have endowed multimodal agents with increasingly strong visual perception and long-horizon reasoning capabilities, making VLM-based autonomous game pla",
-    "link": "https://arxiv.org/abs/2611.27741v1"
+    "title": "Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not",
+    "date": "2026-11-26",
+    "authors": "Libo Sun, Peixiong He, Po-wei Harn",
+    "summary": "Mixture-of-Experts (MoE) models scale through sparse expert routing, but experts process tokens independently. A natural hypothesis is that expert communication (learned topologies, message passing, o",
+    "link": "https://arxiv.org/abs/2611.36726v1"
    },
    {
-    "title": "Average-Depth Variable Execution via Request-Local Token Routing",
-    "date": "2026-11-20",
-    "authors": "Pengjie Zheng, Mengwei Xie, Huan Yang",
-    "summary": "Layer skipping can reduce large language model inference costs, but a request budget does not specify how to allocate layer execution across generated tokens. We introduce \\method{}, which allows toke",
-    "link": "https://arxiv.org/abs/2611.27738v1"
+    "title": "Remembering a Number Without Revealing It: Why Chat and Voice Assistants Cannot Host Bulls-and-Cows and a Commit-Score-Reveal Fix",
+    "date": "2026-11-26",
+    "authors": "Uygar Ege Kocakir, H. Fatih Ugurdag",
+    "summary": "Asked to \"come up with a five-digit number\" and score guesses in Bulls-and-Cows (Mastermind-style feedback such as +2 -1), conversational assistants fail at a task that is trivial for a person. In fiv",
+    "link": "https://arxiv.org/abs/2611.36717v1"
    },
    {
-    "title": "AutoOntologyBench: A Task-Grounded Benchmark for Agentic Knowledge Engineering",
-    "date": "2026-11-20",
-    "authors": "Minye Shao, Chenghao Xiao, Xingyue Zhao",
-    "summary": "Foundation-model agents are increasingly extending beyond software engineering (SWE) into autonomous scientific research, where acquiring and integrating domain knowledge remains a critical challenge.",
-    "link": "https://arxiv.org/abs/2611.27734v1"
+    "title": "AI Crawler Access for AEO and GEO: How Startup Websites Treat AI Search and AI Training Crawlers in robots.txt",
+    "date": "2026-11-26",
+    "authors": "Soroush Mehri, Mojtaba Ebadi, Maziar Gomrokchi",
+    "summary": "AI search crawlers are rarely blocked in the robots.txt files of startup websites, and AI training crawlers are blocked more often, mostly by name. For answer engine optimization (AEO) and generative ",
+    "link": "https://arxiv.org/abs/2611.36714v1"
    },
    {
-    "title": "Quantitative Measurement of Pavement Distress based on Vehicle Camera and Perspective Correction",
-    "date": "2026-11-20",
-    "authors": "Sike Wang, Yizhou Lin, Shuo Li",
-    "summary": "Using image data is becoming an important method for highway agencies to automatically evaluate pavement conditions. However, most studies focus on improving detection accuracy rather than obtaining q",
-    "link": "https://arxiv.org/abs/2611.27728v1"
+    "title": "Revive What Pays: Evidence-Weighted Net-Gain Revival for Mini-Batch k-Means",
+    "date": "2026-11-26",
+    "authors": "Eyal Weiss",
+    "summary": "Mini-batch k-means algorithms such as e-means periodically move rarely used centers to where they reduce the error more, a step called revival. The strongest rule so far, the cost-based revival propos",
+    "link": "https://arxiv.org/abs/2611.36708v1"
    },
    {
-    "title": "A Switching Mechanism for Selecting Environment-Adaptive Personalized Gains in Hearing Aids",
-    "date": "2026-11-20",
-    "authors": "Nafisa Zarrin Tasnim, Nasser Kehtarnavaz",
-    "summary": "Personalized amplification gains for hearing aids have been shown to be preferred over prescriptive gains. Since the preferred settings can vary depending on the background audio environment, this pap",
-    "link": "https://arxiv.org/abs/2611.27726v1"
+    "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+    "date": "2026-11-26",
+    "authors": "Litong Liu, Tianxin Wei, Yuanchen Bei",
+    "summary": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunitie",
+    "link": "https://arxiv.org/abs/2611.36706v1"
    },
    {
-    "title": "Beyond Math, Code, and Logic: Do Reasoning Models Transfer to Scientific Argumentation?",
-    "date": "2026-11-20",
-    "authors": "Buse Sibel Korkmaz, Antonio del Rio Chanona",
-    "summary": "Scientific discourse depends on argumentative reasoning: identifying claims, evaluating evidence, and constructing coherent responses. While recent advances in reasoning-capable language models have d",
-    "link": "https://arxiv.org/abs/2611.27722v1"
+    "title": "Diffusion Large Language Models as Judges: Accuracy, Latency and Biases",
+    "date": "2026-11-26",
+    "authors": "Mirko Casu, Sebastiano Battiato, Andrea Cavallaro",
+    "summary": "LLM judges, Large Language Models that evaluate the outputs of other language models, suffer from evaluation biases, such as position and verbosity. Autoregressive LLMs, today's standard, read their i",
+    "link": "https://arxiv.org/abs/2611.36705v1"
    },
    {
-    "title": "Decision Models for Multilingual Emotion Classification: A Comparative Study Against LLMs and Encoders",
-    "date": "2026-11-20",
-    "authors": "Alessandro Piccolo, Francesco De Nicolò, Francesco Manco",
-    "summary": "Decision models receive a question with a closed list of answers and return a probability for each answer instead of free text. They promise low latency and robustness to prompt wording, but no study ",
-    "link": "https://arxiv.org/abs/2611.27721v1"
+    "title": "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure",
+    "date": "2026-11-26",
+    "authors": "Soroush Mehri, Mehrdad Mehrbod, Mojtaba Ebadi",
+    "summary": "AI search visibility is now tracked by counting which sources AI answer engines such as ChatGPT, Google AI Overviews and Perplexity cite, often for answer engine optimization (AEO) and generative engi",
+    "link": "https://arxiv.org/abs/2611.36697v1"
    },
    {
-    "title": "Solving the pre-image problem in kernel PCA: The reproducing property is all you need",
-    "date": "2026-11-20",
-    "authors": "Joel-Pascal Ntwali N'konzi, Stefan Klus",
-    "summary": "Kernel PCA extends PCA to nonlinear dimensionality reduction by implicitly mapping data into a reproducing kernel Hilbert space (RKHS) via the kernel trick, with applications ranging from image denois",
-    "link": "https://arxiv.org/abs/2611.27718v1"
+    "title": "Resolving Multi-Goal Trade-Offs in Single-Pass Decision Models: Selten's Aspiration Adaptation and the Bartleby Refusal",
+    "date": "2026-11-26",
+    "authors": "Simon Hegelich, Habiba Sarhan, Morteza Shahrezaye",
+    "summary": "Single-pass decision models evaluate typed readout heads (choice, noul, score) in one O(1) forward pass. We prove and show empirically that training unconditioned heads under proper scoring rules over",
+    "link": "https://arxiv.org/abs/2611.36690v1"
    },
    {
-    "title": "Recoverable Symbols, Unstable Execution: Auditing Internal Pathways and Decision Identity in Visual State Tracking",
-    "date": "2026-11-20",
-    "authors": "Ruiqi Liu, Jinming Li, Mo Wang",
-    "summary": "Visual features can retain every symbol a task needs while a model built on them still changes its answer when irrelevant parts of the image change. We study this gap in visual state tracking, where a",
-    "link": "https://arxiv.org/abs/2611.27715v1"
+    "title": "Unsupervised learning of physical concepts via causal representation learning",
+    "date": "2026-11-26",
+    "authors": "Callum Duffy, Carl Fredriksson, Michael O'Riordan",
+    "summary": "Identifying the latent causal variables that govern a physical system from raw observational data is a central problem across the sciences. Causal representation learning (CRL) provides a principled f",
+    "link": "https://arxiv.org/abs/2611.36683v1"
    }
   ]
  },
@@ -94,53 +94,53 @@
   "libs": [
    {
     "pkg": "openai",
-    "last_month": 377514585,
-    "last_week": 93708497
+    "last_month": 382222531,
+    "last_week": 88949681
    },
    {
     "pkg": "huggingface-hub",
-    "last_month": 291624832,
-    "last_week": 70806669
+    "last_month": 296562889,
+    "last_week": 70766423
    },
    {
     "pkg": "anthropic",
-    "last_month": 206731828,
-    "last_week": 50961455
+    "last_month": 208416340,
+    "last_week": 47939329
    },
    {
     "pkg": "langchain",
-    "last_month": 155351819,
-    "last_week": 37486084
+    "last_month": 155200899,
+    "last_week": 36831431
    },
    {
     "pkg": "transformers",
-    "last_month": 118650590,
-    "last_week": 27568516
+    "last_month": 118026000,
+    "last_week": 26135678
    },
    {
     "pkg": "litellm",
-    "last_month": 100197330,
-    "last_week": 26483355
+    "last_month": 104518936,
+    "last_week": 27113031
    },
    {
     "pkg": "langgraph",
-    "last_month": 59421141,
-    "last_week": 15256371
+    "last_month": 59226554,
+    "last_week": 13454141
    },
    {
     "pkg": "vllm",
-    "last_month": 2763317,
-    "last_week": 681792
+    "last_month": 2848798,
+    "last_week": 743724
    },
    {
     "pkg": "crewai",
-    "last_month": 2501213,
-    "last_week": 573619
+    "last_month": 2467591,
+    "last_week": 559802
    },
    {
     "pkg": "llama-index",
-    "last_month": 1690913,
-    "last_week": 403864
+    "last_month": 1666254,
+    "last_week": 388970
    }
   ]
  }

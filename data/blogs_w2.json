@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-23T04:55:00",
+ "collected_at": "2026-11-30T05:21:33",
  "source_status": {
   "Simon Willison": "ok:8",
   "Lilian Weng": "ok:0",
@@ -19,59 +19,59 @@
  "items": [
   {
    "source": "Simon Willison",
-   "title": "Select Styling Specimens",
-   "date": "2026-11-22",
-   "summary": "Tool: Select Styling Specimens I got frustrated at how HTML &lt;select&gt; boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome: So I had Claude Fable 5.2 build me this page showing all of the ways they can be styled: Build an HTML page that shows all of the ways a select box can be styled, I plan to take screenshots in every desktop and mobile browser After some experimentation I've decided my favorite CSS for select boxes is this: select { appearance : none ; color : # 1f2933 ; padding : 0.5 em 2.25 em 0.5 em 0.75 em ; border : 1 px solid # c4cbd3 ",
-   "link": "https://simonwillison.net/2026/Nov/22/select-styling/"
+   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "date": "2026-11-29",
+   "summary": "Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these ",
+   "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
   },
   {
    "source": "Simon Willison",
-   "title": "Muru",
-   "date": "2026-11-21",
-   "summary": "Muru Graham Dumpleton started mod_wsgi 20 years ago, and has been thinking about the ideal way to serve Python web applications in production ever since. Muru is his new, AI-assisted Rust server that aims to provide the best possible tools for running ASGI and WSGI Python apps both in development and production. As he did with wrapture , he's been publishing an extraordinarily detailed account of the project as he works on it - as part of his development process. Here's everything he's published so far, all in the last three weeks: 2026-11-04 — Twenty years of mod_wsgi, and what comes next 202",
-   "link": "https://simonwillison.net/2026/Nov/21/muru/"
+   "title": "sqlite-utils 4.2.2",
+   "date": "2026-11-29",
+   "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
+   "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/"
   },
   {
    "source": "Simon Willison",
-   "title": "Quoting Ravi Vakil",
-   "date": "2026-11-20",
-   "summary": "Alessandro Masullo has a proposed proof of [Generalized Riemann Hypothesis], and Brian Conrad has been looking closely at it for months and gave extensive feedback which is being incorporated, and it is so far looking good. It is all human, with no AI. The hope was to bring Alessandro to Stanford for a year to polish the writing and then announce it after running it by enough people. Now it seems best to put out the current draft. &mdash; Ravi Vakil , Hurried Announcement: Alessandro Masullo GRH Tags: mathematics",
-   "link": "https://simonwillison.net/2026/Nov/20/ravi-vakil/"
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "date": "2026-11-28",
+   "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster desi",
+   "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
   },
   {
    "source": "Simon Willison",
-   "title": "Quoting Levent Alpöge",
-   "date": "2026-11-20",
-   "summary": "I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis. In fact, the method easily extends much further, resolving the so-called Generalized Riemann Hypothesis, and I expect, with more time, the Extended Riemann Hypothesis too. Claude and I have also formalized the arguments without assumptions. It is natural to feel that this is an end, in my case a loss of a principal guiding light, but what I saw during the course of progress so amazed me that I believe it is one dawn across science of something far greater. [...] Claude and I have had a great time together with",
-   "link": "https://simonwillison.net/2026/Nov/20/levent-alpoge/"
+   "title": "datasette-charts-pie 0.1a0",
+   "date": "2026-11-28",
+   "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
+   "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
   },
   {
    "source": "Simon Willison",
-   "title": "llm-gemini 0.38.1",
-   "date": "2026-11-20",
-   "summary": "Release: llm-gemini 0.38.1 Gemini 4 Carbon only supports low , medium and high reasoning levels - but Gemini 4 Hydrogen and Gemini 4 Neon both have an extra xhigh level. I missed that when I added those models to the llm-gemini plugin, which is now fixed in this dot release. The xhigh setting for Hydrogen makes a significant difference. I updated my Gemini 4 comparison grid - note how Hydrogen at high used 5,311 output tokens and cost 3.99 cents, but the same model at xhigh used 31,477 output tokens, cost 23.61 cents, and produced a pelican that's competitive with Gemini 4 Neon: Tags: gemini ,",
-   "link": "https://simonwillison.net/2026/Nov/20/llm-gemini/"
+   "title": "datasette-charts 0.5a0",
+   "date": "2026-11-28",
+   "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them to determine how many records were active during different time periods. Here's a calendar heat map demo in Datasette Lite, showing the publish dates of releases in the Datasette package ecosystem. T",
+   "link": "https://simonwillison.net/2026/Nov/28/datasette-charts/"
   },
   {
    "source": "Simon Willison",
-   "title": "Token fraud is here and it’s BAD (YouTube)",
-   "date": "2026-11-20",
-   "summary": "Token fraud is here and it’s BAD (YouTube) Claire Vo runs ChatPRD , an AI platform that helps product managers \"turn an idea into a spec\". The product has been live since the GPT-4 era, and Claire has been building it in public for much of that time. In this YouTube video (see also the accompanying Twitter post ) Claire describes the flood of token fraud she has seen from groups abusing the product's free trial, sometimes just to get free AI usage but often to resell tokens or run other commercial enterprises on top of the ChatPRD agent. I am funding a international Roblox and Fortnite map stu",
-   "link": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/"
+   "title": "datasette-charts 0.4a0",
+   "date": "2026-11-27",
+   "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io . The new website includes a tutorial for plugin authors , and a gallery showing all of the core cha",
+   "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
   },
   {
    "source": "Simon Willison",
-   "title": "PostgreSQL 19 Released",
-   "date": "2026-11-19",
-   "summary": "PostgreSQL 19 Released Most years PostgreSQL ships a new release in September, but this year's release came two months later thanks mainly to the flurry of issues that the PostgreSQL team needed to address as part of the ongoing AI-reported vulnerability apocalypse. This release was definitely worth the wait. My favorite new feature is this one: For applications that send reads to standbys, PostgreSQL 19 adds \"read-your-writes\" consistency with the new WAIT FOR LSN command. A session on a standby can use WAIT FOR LSN to wait until the standby has replayed the write-ahead log (WAL) up to a spec",
-   "link": "https://simonwillison.net/2026/Nov/19/postgresql-19/"
+   "title": "datasette-mcp 0.4",
+   "date": "2026-11-27",
+   "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
+   "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/"
   },
   {
    "source": "Simon Willison",
-   "title": "llm-gemini 0.38",
-   "date": "2026-11-18",
-   "summary": "Release: llm-gemini 0.38 Today Google introduced Gemini 4 Neon . I wrote recently about how confusing the pricing for the Gemini 4 series was - Neon has somehow made this even worse. Previously the Gemini 4 lineup was Hydrogen, Argon, and Carbon - where Argon and Carbon were the same price , and Hydrogen was 3/4 of that price now but will be 1/4 of that price when the other two double an 1st December once their initial discount pricing expires. The Neon announcement pretends that Argon doesn't exist. Here's their new image explaining the model line-up: So the lineup now, from most to least exp",
-   "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/"
+   "title": "Quoting Jack Despain Zhou",
+   "date": "2026-11-26",
+   "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputations and mine, and I see Claude . &mdash; Jack Despain Zhou , Spitting in the Face of Glaude Tags: ai-misuse , claude , generative-ai , ai , llms",
+   "link": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/"
   },
   {
    "source": "Sebastian Raschka",
@@ -103,65 +103,65 @@
   },
   {
    "source": "HuggingFace Blog",
-   "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-   "date": "2026-11-20",
+   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+   "date": "2026-11-27",
    "summary": "",
-   "link": "https://huggingface.co/blog/inkling2mini"
+   "link": "https://huggingface.co/blog/video-trainium3"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-   "date": "2026-11-20",
+   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+   "date": "2026-11-26",
    "summary": "",
-   "link": "https://huggingface.co/blog/harness-adapters-at-scale"
+   "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-   "date": "2026-11-18",
+   "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+   "date": "2026-11-26",
    "summary": "",
-   "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin"
+   "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "Why your fine-tuning job takes longer than the FLOPs say",
-   "date": "2026-11-18",
+   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+   "date": "2026-11-26",
    "summary": "",
-   "link": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time"
+   "link": "https://huggingface.co/blog/training-swarms"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-   "date": "2026-11-18",
+   "title": "Where scientists draw the line on AI agents",
+   "date": "2026-11-25",
    "summary": "",
-   "link": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse"
+   "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-   "date": "2026-11-18",
+   "title": "An Indic Voice Agent with CUGA",
+   "date": "2026-11-25",
    "summary": "",
-   "link": "https://huggingface.co/blog/moe-expert-streaming"
+   "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-   "date": "2026-11-18",
+   "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+   "date": "2026-11-25",
    "summary": "",
-   "link": "https://huggingface.co/blog/rumble-2-flash"
+   "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-   "date": "2026-11-16",
+   "title": "How to build and maintain an agentic evaluation",
+   "date": "2026-11-23",
    "summary": "",
-   "link": "https://huggingface.co/blog/openrouter"
+   "link": "https://huggingface.co/blog/agentic-evals"
   },
   {
    "source": "Eugene Yan",
-   "title": "How Public Evals Work and Fail, and What Should Change",
+   "title": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
    "date": "2026-11-22",
-   "summary": "How to read eval scores and what to question, from a teardown of 12 benchmarks.",
+   "summary": "How benchmarks are built, the bugs they have, and hot takes on what should change.",
    "link": "https://eugeneyan.com/writing/public-evals"
   },
   {
@@ -173,59 +173,73 @@
   },
   {
    "source": "OpenAI News",
-   "title": "Perplexity and Intelligence",
-   "date": "2026-11-22",
-   "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-   "link": "https://openai.com/index/perplexity-and-intelligence"
+   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "date": "2026-11-24",
+   "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+   "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
   },
   {
    "source": "OpenAI News",
-   "title": "Combatting adversarial distillation",
-   "date": "2026-11-20",
-   "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-   "link": "https://openai.com/index/combatting-adversarial-distillation"
+   "title": "Searching for distant planets with Astra",
+   "date": "2026-11-24",
+   "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+   "link": "https://openai.com/index/searching-for-distant-planets-with-astra"
   },
   {
    "source": "OpenAI News",
-   "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-   "date": "2026-11-20",
-   "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-   "link": "https://openai.com/business/customer-stories/hebbia"
+   "title": "How Intentful uses dots to make more time for growth",
+   "date": "2026-11-24",
+   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+   "link": "https://openai.com/business/customer-stories/intentful-dots"
   },
   {
    "source": "OpenAI News",
-   "title": "Can AI help scientists identify promising drug candidates?",
-   "date": "2026-11-20",
-   "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-   "link": "https://openai.com/index/introducing-medchembench"
+   "title": "How iFood scales coding agents across 15,000 repositories",
+   "date": "2026-11-24",
+   "summary": "",
+   "link": "https://openai.com/business/customer-stories/ifood"
   },
   {
    "source": "OpenAI News",
-   "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-   "date": "2026-11-19",
-   "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-   "link": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast"
+   "title": "Clay helps sales teams win with Codex and ChatGPT",
+   "date": "2026-11-24",
+   "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+   "link": "https://openai.com/business/customer-stories/clay-plugins-openai"
   },
   {
    "source": "OpenAI News",
-   "title": "Deploying Daybreak Red",
-   "date": "2026-11-19",
-   "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-   "link": "https://openai.com/business/learn/deploying-daybreak-red"
+   "title": "OpenAI and Cisco introduce Shirudo",
+   "date": "2026-11-23",
+   "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
+   "link": "https://openai.com/index/introducing-shirudo"
   },
   {
    "source": "OpenAI News",
-   "title": "See PR scans in action",
-   "date": "2026-11-19",
-   "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-   "link": "https://openai.com/business/learn/pr-scans-demo"
+   "title": "Connected intelligence for in-house legal",
+   "date": "2026-11-23",
+   "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
+   "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
   },
   {
    "source": "OpenAI News",
-   "title": "Get started with Daybreak Blue",
-   "date": "2026-11-19",
-   "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-   "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo"
+   "title": "Richpanel helps companies automate 50% of support in 30 days",
+   "date": "2026-11-23",
+   "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
+   "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support"
+  },
+  {
+   "source": "Google Research",
+   "title": "Verifiable Social Reasoning for LLM Assistants",
+   "date": "2026-11-25",
+   "summary": "Generative AI",
+   "link": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/"
+  },
+  {
+   "source": "Google Research",
+   "title": "Supercharging transformer residual connections",
+   "date": "2026-11-23",
+   "summary": "Algorithms & Theory",
+   "link": "https://research.google/blog/supercharging-transformer-residual-connections/"
   },
   {
    "source": "Google Research",
@@ -268,20 +282,6 @@
    "date": "2026-11-05",
    "summary": "Health & Bioscience",
    "link": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/"
-  },
-  {
-   "source": "Google Research",
-   "title": "Agile Deliberation: How AI helps humans define the gray areas",
-   "date": "2026-11-04",
-   "summary": "Data Mining & Modeling",
-   "link": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/"
-  },
-  {
-   "source": "Google Research",
-   "title": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
-   "date": "2026-10-27",
-   "summary": "Education Innovation",
-   "link": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/"
   }
  ]
 }

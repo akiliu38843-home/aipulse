@@ -1,63 +1,63 @@
 {
- "as_of": "2026-11-23",
+ "as_of": "2026-11-30",
  "model": "deepseek-chat",
  "enterprise": {
   "NVDA": {
    "name": "NVIDIA Corporation",
-   "ai_strategy_one_line_zh": "以全栈CUDA软硬件协同平台构建数据中心级AI基础设施，赋能云服务商、模型商与企业。",
-   "ai_strategy_one_line_en": "Builds full-stack, data-center-scale AI infrastructure via CUDA, co-designed hardware, software and models for CSPs, model makers and enterprises.",
+   "ai_strategy_one_line_zh": "以CUDA软件栈和全栈协同设计构建数据中心级AI基础设施平台",
+   "ai_strategy_one_line_en": "Builds data center-scale AI infrastructure through CUDA software and extreme co-designed full-stack platform.",
    "canonical_theme": "Enterprise AI Platform",
    "concrete_bets": [
-    "CUDA software stack and domain libraries",
-    "Data-center-scale extreme co-design (Blackwell)",
-    "Full-stack platform with AI models and services"
+    "CUDA software stack",
+    "Data center-scale extreme co-design infrastructure",
+    "Full-stack platform strategy (hardware, systems, software, models)"
    ],
    "_usage": {
     "prompt_tokens": 654,
-    "completion_tokens": 145,
-    "total_tokens": 799,
+    "completion_tokens": 126,
+    "total_tokens": 780,
     "prompt_tokens_details": {
-     "cached_tokens": 0
+     "cached_tokens": 512
     },
-    "prompt_cache_hit_tokens": 0,
-    "prompt_cache_miss_tokens": 654
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 142
    }
   },
   "MSFT": {
    "name": "Microsoft Corporation",
-   "ai_strategy_one_line_zh": "以负责任的全栈AI平台赋能个人与组织，通过智能云和Microsoft 365 Copilot及代理实现生产力变革并优先保障安全。",
-   "ai_strategy_one_line_en": "Empower every person and organization through a responsible, full-stack AI platform spanning the intelligent cloud and Microsoft 365 Copilot and agents, prioritizing security.",
+   "ai_strategy_one_line_zh": "在全技术栈普及负责任的人工智能，以智能云和 Copilot 代理驱动生产力变革",
+   "ai_strategy_one_line_en": "Democratize responsible AI across the full tech stack, led by intelligent cloud and Copilot agents",
    "canonical_theme": "Enterprise AI Platform",
    "concrete_bets": [
-    "Microsoft Cloud AI platform wave",
+    "Microsoft Cloud intelligent platform",
     "Microsoft 365 Copilot and agents",
-    "Security-first responsible AI"
+    "Integrated AI-driven security and compliance"
    ],
    "_usage": {
     "prompt_tokens": 604,
-    "completion_tokens": 141,
-    "total_tokens": 745,
+    "completion_tokens": 98,
+    "total_tokens": 702,
     "prompt_tokens_details": {
-     "cached_tokens": 384
+     "cached_tokens": 0
     },
-    "prompt_cache_hit_tokens": 384,
-    "prompt_cache_miss_tokens": 220
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 604
    }
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
-   "ai_strategy_one_line_zh": "通过AIP平台将生成式AI与现有数据平台结合，实现企业及政府领域负责任AI优势。",
-   "ai_strategy_one_line_en": "Combine generative AI with existing data platforms via AIP to enable responsible AI advantage across enterprise and government.",
+   "ai_strategy_one_line_zh": "以Ontology为核心，将生成式AI与Gotham、Foundry等平台集成，赋能企业与政府决策。",
+   "ai_strategy_one_line_en": "Integrates generative AI into Gotham and Foundry via the Ontology to bring AI to enterprise and government decisions.",
    "canonical_theme": "Enterprise AI Platform",
    "concrete_bets": [
     "AIP platform",
-    "Ontology integration",
-    "Gotham and Foundry AI enablement"
+    "Ontology data integration layer",
+    "Multi-LLM access (open-source, self-hosted, commercial)"
    ],
    "_usage": {
     "prompt_tokens": 660,
-    "completion_tokens": 125,
-    "total_tokens": 785,
+    "completion_tokens": 118,
+    "total_tokens": 778,
     "prompt_tokens_details": {
      "cached_tokens": 512
     },
@@ -67,108 +67,109 @@
   },
   "META": {
    "name": "Meta Platforms, Inc.",
-   "ai_strategy_one_line_zh": "以AI驱动社交与沉浸式体验，通过Meta AI助手、AI眼镜及底层模型投资构建下一代计算平台。",
-   "ai_strategy_one_line_en": "AI-driven social and immersive experiences via Meta AI assistant, AI glasses, and foundational model investments for next-gen computing.",
+   "ai_strategy_one_line_zh": "以自研AI驱动全系产品体验与内容推荐,并延伸至AI眼镜和下一代计算平台",
+   "ai_strategy_one_line_en": "Uses in-house AI to power ranking, discovery, and Meta AI across apps, AI glasses, and next-gen computing.",
    "canonical_theme": "Foundation Models",
    "concrete_bets": [
-    "Meta AI assistant",
-    "AI glasses (Ray-Ban Meta, Oakley Meta)",
-    "AI content ranking and discovery engine"
+    "Meta AI assistant across apps, web, and AI glasses",
+    "AI-driven content ranking and discovery engine",
+    "Reality Labs AI and AR wearables research"
    ],
    "_usage": {
     "prompt_tokens": 702,
-    "completion_tokens": 127,
-    "total_tokens": 829,
+    "completion_tokens": 119,
+    "total_tokens": 821,
     "prompt_tokens_details": {
-     "cached_tokens": 0
+     "cached_tokens": 512
     },
-    "prompt_cache_hit_tokens": 0,
-    "prompt_cache_miss_tokens": 702
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 190
    }
   }
  },
  "blog": {
   "themes": [
    {
-    "name_zh": "模型评测与可信度",
-    "name_en": "Evals & Trust",
+    "name_zh": "AI编码与代理落地",
+    "name_en": "AI Coding Agents",
+    "canonical_signal": "AI编码agent当硬技能",
+    "member_indices": [
+     1,
+     26,
+     27,
+     24,
+     25,
+     30,
+     5
+    ],
+    "evidence_one_line_zh": "聚焦AI代理/编码工具在真实业务中的规模化应用，如iFood万级仓库、Clay销售、Astra寻星与客户支持自动化。",
+    "evidence_one_line_en": "Focuses on scaling AI coding agents and assistants in real business workflows, from 15k repos to sales and support automation."
+   },
+   {
+    "name_zh": "评测与基准反思",
+    "name_en": "Evals and Benchmarks",
     "canonical_signal": "Eval 评测",
     "member_indices": [
-     21,
-     23,
-     25,
-     26,
-     6,
-     24
-    ],
-    "evidence_one_line_zh": "公共评测方法、困惑度指标、金融与药物领域评测、token欺诈与对抗蒸馏，均聚焦衡量与保障模型能力可信。",
-    "evidence_one_line_en": "Public benchmarks, perplexity, domain evals, token fraud, and adversarial distillation all address measuring and securing model capability."
-   },
-   {
-    "name_zh": "推理部署与效率",
-    "name_en": "Serving & Efficiency",
-    "canonical_signal": "Serving 推理",
-    "member_indices": [
-     13,
-     14,
-     15,
-     16,
-     18,
      20,
-     19,
+     21,
+     16,
      17
     ],
-    "evidence_one_line_zh": "本地小模型、harness适配、后训练效率、微调性能、MoE极限推理、开放权重托管、语音与时序模型部署。",
-    "evidence_one_line_en": "Local models, harness adapters, post-training efficiency, fine-tuning performance, MoE inference, open-weight hosting, speech and time-series deployment."
+    "evidence_one_line_zh": "围绕评测体系构建、12项评测的经验教训，以及多智能体系统与AI代理边界的研究与度量。",
+    "evidence_one_line_en": "Covers building agentic evaluations, lessons from 12 evals, and research on multi-agent systems and where scientists draw agent lines."
    },
    {
-    "name_zh": "LLM架构与训练",
-    "name_en": "LLM Architecture",
+    "name_zh": "LLM架构与推理前沿",
+    "name_en": "LLM Architecture Frontiers",
     "canonical_signal": "LLM/生成式AI应用",
     "member_indices": [
      9,
      10,
      11,
      12,
-     38
-    ],
-    "evidence_one_line_zh": "位置编码、推理模型课程、文本分类演进、循环Transformer与隐藏推理、持续学习睡眠框架等模型机制研究。",
-    "evidence_one_line_en": "Positional embeddings, reasoning-model courses, text-classification evolution, looped transformers, and continual-learning frameworks all study model mechanisms."
-   },
-   {
-    "name_zh": "AI产品与代理",
-    "name_en": "AI Products & Agents",
-    "canonical_signal": "AI Agents/编排",
-    "member_indices": [
-     1,
-     8,
-     5,
-     2,
-     28,
-     29,
-     30,
-     27,
+     32,
      31
     ],
-    "evidence_one_line_zh": "Gemini模型接入、Python服务框架、Daybreak安全调查代理、PR扫描、性能工厂与Gemini语音代理等产品化代理能力。",
-    "evidence_one_line_en": "Gemini integrations, Python serving, Daybreak security agents, PR scans, performance workflows, and Gemini voice agents represent productized agent capabilities."
+    "evidence_one_line_zh": "深入位置编码、推理模型课程、文本分类、循环Transformer与残差连接等LLM基础架构和训练研究。",
+    "evidence_one_line_en": "Deep dives into positional embeddings, reasoning-model courses, text classification, looped transformers, residual connections and verifiable reasoning."
    },
    {
-    "name_zh": "AI科学与数学",
-    "name_en": "AI for Science",
-    "canonical_signal": "OTHER",
+    "name_zh": "推理部署与开源工具",
+    "name_en": "Serving and Open Tooling",
+    "canonical_signal": "Serving 推理",
+    "member_indices": [
+     13,
+     14,
+     15,
+     18,
+     19,
+     28,
+     7,
+     2
+    ],
+    "evidence_one_line_zh": "覆盖Trainium3视频生成、AMD基准面板、Nemotron微调、CUGA语音代理、单卡推理优化及开源运行时与sqlite工具。",
+    "evidence_one_line_en": "Covers inference deployment on Trainium3, AMD benchmarks, Nemotron fine-tuning, voice agents, single-GPU optimization, open runtimes and tooling."
+   },
+   {
+    "name_zh": "生成式AI多领域应用",
+    "name_en": "Generative AI Applications",
+    "canonical_signal": "多模态",
     "member_indices": [
      3,
-     4,
-     32,
+     8,
+     23,
      33,
      34,
      35,
      36,
-     37
+     37,
+     38,
+     29,
+     4,
+     5
     ],
-    "evidence_one_line_zh": "黎曼猜想证明讨论、量子计算游戏、Antigravity科研、可穿戴健康风险、语言探索器与敏捷商讨等AI辅助科学探索。",
-    "evidence_one_line_en": "Riemann Hypothesis debates, quantum games, Antigravity research, wearable health, language explorer, and deliberation cover AI-assisted science."
+    "evidence_one_line_zh": "展示代码驱动插图、蛋白质设计、Duplex商务电话、量子游戏、可穿戴健康、语言探索及法务等生成式AI跨领域应用。",
+    "evidence_one_line_en": "Showcases generative AI across code-driven visuals, protein design, Duplex calls, quantum games, wearables, language exploration, legal and charts."
    }
   ]
  },
@@ -177,13 +178,13 @@
    "多模态": "多模态",
    "具身/机器人AI": "具身/机器人AI",
    "RAG": "RAG",
-   "Enterprise AI Platform": "Enterprise AI Platform",
-   "Multimodal": "多模态",
-   "LLM/生成式AI应用": "LLM/生成式AI应用",
+   "Enterprise AI Platform": "AI Agents/编排",
+   "Foundation Models": "LLM/生成式AI应用",
+   "Eval 评测": "Eval 评测",
    "Serving 推理": "Serving 推理",
+   "LLM/生成式AI应用": "LLM/生成式AI应用",
    "AI Agents/编排": "AI Agents/编排",
    "MCP 协议": "MCP 协议",
-   "Eval 评测": "Eval 评测",
    "Python": "Python",
    "AWS/Azure 云": "AWS/Azure 云",
    "Docker/Kubernetes": "Docker/Kubernetes",
@@ -202,9 +203,7 @@
    "LLM架构(attention/MoE)": "LLM架构(attention/MoE)",
    "与AI协作的工作方式": "与AI协作的工作方式"
   },
-  "new_canonicals": [
-   "Enterprise AI Platform"
-  ],
-  "notes": "Mapped spelling/synonym variants to known canonicals: Multimodal->多模态; AI系统可观测性 and Token/成本可观测->AI系统可观测性/成本; Prompt injection/AI安全->AI安全/Responsible AI; 企业数据上的应用LLM->LLM/生成式AI应用; both AI编码agent variants->AI编码agent当硬技能. Proposed one new canonical 'Enterprise AI Platform' because 'Enterprise AI Platform' is a distinct platform-level theme not covered by known canonicals (closest known is MLOps/LLMOps or LLM/生成式AI应用, but it denotes enterprise AI platform strategy)."
+  "new_canonicals": [],
+  "notes": "All raw themes mapped to known canonicals or equivalent groups; no new canonicals needed. Trivial variants and near-duplicates were grouped: AI系统可观测性/Token成本可观测 → AI系统可观测性/成本; Prompt injection/AI安全 → AI安全/Responsible AI; AI编码agent(Claude Code/Cursor/Codex)当技能/必备技能 → AI编码agent当硬技能; Enterprise AI Platform and 企业数据上的应用LLM grouped under LLM/生成式AI应用; Foundation Models grouped under LLM/生成式AI应用."
  }
 }
