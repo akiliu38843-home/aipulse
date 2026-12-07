@@ -1,28 +1,24 @@
 {
- "as_of": "2026-11-30",
+ "as_of": "2026-12-07",
  "foresight": [
+  {
+   "theme": "AI Agents/编排",
+   "sources": 4
+  },
   {
    "theme": "RAG",
    "sources": 4
   },
   {
-   "theme": "AI Agents/编排",
-   "sources": 3
+   "theme": "多模态",
+   "sources": 4
   },
   {
    "theme": "Eval 评测",
    "sources": 3
   },
   {
-   "theme": "多模态",
-   "sources": 3
-  },
-  {
-   "theme": "AI编码agent当硬技能",
-   "sources": 2
-  },
-  {
-   "theme": "Serving 推理",
+   "theme": "AI安全/Responsible AI",
    "sources": 2
   }
  ],
@@ -56,21 +52,21 @@
   "source": "W1 (2026-05-19, 63 岗样本中 22 个有 yearly salary)"
  },
  "salary_this_week_snapshot": {
-  "median_k": 171,
-  "n": 24,
+  "median_k": 134,
+  "n": 23,
   "note": "本周样本量不稳，仅辅助参考；以 salary baseline 为准"
  },
  "top_employers": [
+  "OpenSesame",
   "Infinitech",
-  "Bold Penguin, Inc.",
-  "HirePower AI",
-  "Auspor",
-  "MiPrep AI"
+  "Booz Allen Hamilton",
+  "SCP Health",
+  "CrowdStrike"
  ],
  "target_roles": [
   "AI Engineer",
   "ML Engineer",
   "Machine Learning Engineer"
  ],
- "ai_jobs_total": 35
+ "ai_jobs_total": 45
 }

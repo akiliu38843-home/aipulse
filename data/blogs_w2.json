@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-30T05:21:33",
+ "collected_at": "2026-12-07T05:24:32",
  "source_status": {
   "Simon Willison": "ok:8",
   "Lilian Weng": "ok:0",
@@ -8,7 +8,7 @@
   "Chip Huyen": "ok:0",
   "Eugene Yan": "ok:1",
   "Jay Alammar": "ok:0",
-  "Berkeley BAIR": "ok:1",
+  "Berkeley BAIR": "ok:5",
   "The Gradient": "ok:0",
   "DeepLearning.AI Batch": "empty (bozo:1)",
   "OpenAI News": "ok:8",
@@ -19,59 +19,59 @@
  "items": [
   {
    "source": "Simon Willison",
-   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-   "date": "2026-11-29",
-   "summary": "Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these ",
-   "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+   "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+   "date": "2026-12-06",
+   "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more about the plugin in the datasette-apps README . Tags: datasette , datasette-apps",
+   "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
   },
   {
    "source": "Simon Willison",
-   "title": "sqlite-utils 4.2.2",
-   "date": "2026-11-29",
-   "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
-   "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/"
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+   "date": "2026-12-05",
+   "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've ",
+   "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
   },
   {
    "source": "Simon Willison",
-   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-   "date": "2026-11-28",
-   "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster desi",
-   "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+   "title": "datasette-llm 0.2a0",
+   "date": "2026-12-05",
+   "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , l",
+   "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
   },
   {
    "source": "Simon Willison",
-   "title": "datasette-charts-pie 0.1a0",
-   "date": "2026-11-28",
-   "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
-   "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "date": "2026-12-05",
+   "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s rece",
+   "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
   },
   {
    "source": "Simon Willison",
-   "title": "datasette-charts 0.5a0",
-   "date": "2026-11-28",
-   "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them to determine how many records were active during different time periods. Here's a calendar heat map demo in Datasette Lite, showing the publish dates of releases in the Datasette package ecosystem. T",
-   "link": "https://simonwillison.net/2026/Nov/28/datasette-charts/"
+   "title": "Quoting Lawrence Lessig",
+   "date": "2026-12-05",
+   "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless ar",
+   "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
   },
   {
    "source": "Simon Willison",
-   "title": "datasette-charts 0.4a0",
-   "date": "2026-11-27",
-   "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io . The new website includes a tutorial for plugin authors , and a gallery showing all of the core cha",
-   "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
+   "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+   "date": "2026-12-04",
+   "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python , datasette , datasette-lite , psf , podcast-appearances , datasette-agent",
+   "link": "https://simonwillison.net/2026/Dec/4/talk-python/"
   },
   {
    "source": "Simon Willison",
-   "title": "datasette-mcp 0.4",
-   "date": "2026-11-27",
-   "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
-   "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/"
+   "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+   "date": "2026-12-04",
+   "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags: youtube , datasette , webassembly , pyodide , datasette-lite",
+   "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/"
   },
   {
    "source": "Simon Willison",
-   "title": "Quoting Jack Despain Zhou",
-   "date": "2026-11-26",
-   "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputations and mine, and I see Claude . &mdash; Jack Despain Zhou , Spitting in the Face of Glaude Tags: ai-misuse , claude , generative-ai , ai , llms",
-   "link": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/"
+   "title": "November sponsors-only newsletter",
+   "date": "2026-12-04",
+   "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter",
+   "link": "https://simonwillison.net/2026/Dec/4/november/"
   },
   {
    "source": "Sebastian Raschka",
@@ -103,59 +103,59 @@
   },
   {
    "source": "HuggingFace Blog",
-   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-   "date": "2026-11-27",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "date": "2026-12-04",
    "summary": "",
-   "link": "https://huggingface.co/blog/video-trainium3"
+   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-   "date": "2026-11-26",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "date": "2026-12-04",
    "summary": "",
-   "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+   "link": "https://huggingface.co/blog/qwen4"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-   "date": "2026-11-26",
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "date": "2026-12-03",
    "summary": "",
-   "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
+   "link": "https://huggingface.co/blog/allenai/molmo3"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-   "date": "2026-11-26",
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "date": "2026-12-03",
    "summary": "",
-   "link": "https://huggingface.co/blog/training-swarms"
+   "link": "https://huggingface.co/blog/qvac/visionpsy2-blog"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "Where scientists draw the line on AI agents",
-   "date": "2026-11-25",
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "date": "2026-12-02",
    "summary": "",
-   "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"
+   "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "An Indic Voice Agent with CUGA",
-   "date": "2026-11-25",
+   "title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "date": "2026-12-02",
    "summary": "",
-   "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga"
+   "link": "https://huggingface.co/blog/voice-code-bench"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-   "date": "2026-11-25",
+   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+   "date": "2026-12-01",
    "summary": "",
-   "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
+   "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "How to build and maintain an agentic evaluation",
-   "date": "2026-11-23",
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "date": "2026-11-30",
    "summary": "",
-   "link": "https://huggingface.co/blog/agentic-evals"
+   "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
   },
   {
    "source": "Eugene Yan",
@@ -166,66 +166,115 @@
   },
   {
    "source": "Berkeley BAIR",
+   "title": "Fantastic ML Discoveries and Where to Find Them",
+   "date": "2026-12-05",
+   "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI research. Nor does it come mainly from a lack of capability. It comes from the lack of trustworthy verification of progress in ML. We built FantasticML to supply that verification: an expert-verified benchmark of 48 tasks at the active fronti",
+   "link": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+  },
+  {
+   "source": "Berkeley BAIR",
+   "title": "BAIR at NeurIPS 2026",
+   "date": "2026-12-04",
+   "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See below for the full schedule of sessions with BAIR members, including papers co-authored with collaborators at other universities and companies. December 6–13, 2026 Sydney · Atlanta · Paris Times are local to each site 224 Papers 168 main track · 51 evaluations &",
+   "link": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/"
+  },
+  {
+   "source": "Berkeley BAIR",
+   "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+   "date": "2026-12-03",
+   "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to write it back. The agent passes only if its version is better than the authors’ own code. … The 48 public tasks, grouped by domain: from databases, MLSys and HPC to cryptography, security and robotics. An agent has five hours on each task. While it works, a judge scores its patches on development workl",
+   "link": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/"
+  },
+  {
+   "source": "Berkeley BAIR",
+   "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+   "date": "2026-12-02",
+   "summary": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success is binary, tasks like peeling a potato are characterized by contact-rich, force-sensitive dynamics and defined by implicit success criteria. In these domains, the notion of “success” is continuous and highly subjective (e.g. smoothness of motion, aesthetics of peel). The difficulty of collecting high-quality demonstration data and explici",
+   "link": "https://bair.berkeley.edu/blog/2026/12/02/peel/"
+  },
+  {
+   "source": "Berkeley BAIR",
    "title": "BAIR at CoRL 2026",
    "date": "2026-11-09",
-   "summary": "The Conference on Robot Learning (CoRL) takes place November 9–12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr. See below for the full schedule of sessions with BAIR members, including papers co-authored with collaborators at other universities and companies. November 9–12, 2026 Austin, Texas All times CST · UTC−6 33 Main-conference papers 4 Late-breaking results (LBR) posters 10 Orals &amp; spotlights 3 orals · 7 spotlights 4 Days of research November 9–12 Mon Nov 9 Tue",
-   "link": "http://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/"
+   "summary": "--> The Conference on Robot Learning (CoRL) takes place November 9–12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr. See below for the full schedule of sessions with BAIR members, including papers co-authored with collaborators at other universities and companies. November 9–12, 2026 Austin, Texas All times CST · UTC−6 33 Main-conference papers 4 Late-breaking results (LBR) posters 10 Orals &amp; spotlights 3 orals · 7 spotlights 4 Days of research November 9–12 Mon Nov 9",
+   "link": "https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/"
   },
   {
    "source": "OpenAI News",
-   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-   "date": "2026-11-24",
-   "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-   "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "date": "2026-12-05",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography"
   },
   {
    "source": "OpenAI News",
-   "title": "Searching for distant planets with Astra",
-   "date": "2026-11-24",
-   "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-   "link": "https://openai.com/index/searching-for-distant-planets-with-astra"
+   "title": "Expanding AI access for California’s public servants",
+   "date": "2026-12-04",
+   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "link": "https://openai.com/index/expanding-ai-access-california-government"
   },
   {
    "source": "OpenAI News",
-   "title": "How Intentful uses dots to make more time for growth",
-   "date": "2026-11-24",
-   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-   "link": "https://openai.com/business/customer-stories/intentful-dots"
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "date": "2026-12-04",
+   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
   },
   {
    "source": "OpenAI News",
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "date": "2026-11-24",
-   "summary": "",
-   "link": "https://openai.com/business/customer-stories/ifood"
+   "title": "How we measure alignment",
+   "date": "2026-12-03",
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "link": "https://openai.com/index/how-we-measure-alignment"
   },
   {
    "source": "OpenAI News",
-   "title": "Clay helps sales teams win with Codex and ChatGPT",
-   "date": "2026-11-24",
-   "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-   "link": "https://openai.com/business/customer-stories/clay-plugins-openai"
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "date": "2026-12-03",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "link": "https://openai.com/business/customer-stories/intuit"
   },
   {
    "source": "OpenAI News",
-   "title": "OpenAI and Cisco introduce Shirudo",
-   "date": "2026-11-23",
-   "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-   "link": "https://openai.com/index/introducing-shirudo"
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "date": "2026-12-03",
+   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+   "link": "https://openai.com/business/customer-stories/pillsbury"
   },
   {
    "source": "OpenAI News",
-   "title": "Connected intelligence for in-house legal",
-   "date": "2026-11-23",
-   "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-   "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
+   "title": "The demand for frontier intelligence",
+   "date": "2026-12-02",
+   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "link": "https://openai.com/index/the-demand-for-frontier-intelligence"
   },
   {
    "source": "OpenAI News",
-   "title": "Richpanel helps companies automate 50% of support in 30 days",
-   "date": "2026-11-23",
-   "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-   "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support"
+   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "date": "2026-12-02",
+   "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+   "link": "https://openai.com/business/customer-stories/leave-a-nest"
+  },
+  {
+   "source": "Google Research",
+   "title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "date": "2026-12-04",
+   "summary": "General Science",
+   "link": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+  },
+  {
+   "source": "Google Research",
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "date": "2026-12-03",
+   "summary": "Generative AI",
+   "link": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+  },
+  {
+   "source": "Google Research",
+   "title": "Bringing climate risk into focus with GenFocal",
+   "date": "2026-11-30",
+   "summary": "Climate & Sustainability",
+   "link": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
   },
   {
    "source": "Google Research",
@@ -261,27 +310,6 @@
    "date": "2026-11-13",
    "summary": "Education Innovation",
    "link": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/"
-  },
-  {
-   "source": "Google Research",
-   "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
-   "date": "2026-11-11",
-   "summary": "Health & Bioscience",
-   "link": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/"
-  },
-  {
-   "source": "Google Research",
-   "title": "Exploring the world's languages with Language Explorer",
-   "date": "2026-11-09",
-   "summary": "Natural Language Processing",
-   "link": "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/"
-  },
-  {
-   "source": "Google Research",
-   "title": "Detecting signs of hypertension using wearable sensors",
-   "date": "2026-11-05",
-   "summary": "Health & Bioscience",
-   "link": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/"
   }
  ]
 }

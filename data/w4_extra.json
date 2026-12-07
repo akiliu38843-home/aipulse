@@ -1,91 +1,91 @@
 {
- "collected_at": "2026-11-30T05:21:40",
+ "collected_at": "2026-12-07T05:24:40",
  "arxiv": {
   "status": "ok:12",
   "papers": [
    {
-    "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
-    "date": "2026-11-27",
-    "authors": "Abdulkadir Gokce, Yingtian Tang, Martin Schrimpf",
-    "summary": "Task-optimized neural networks are the leading in-silico models of sensory cortex, yet the field lacks a unified understanding of which modeling choices drive improved brain alignment. Prior NeuroAI w",
-    "link": "https://arxiv.org/abs/2611.36740v1"
+    "title": "UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing",
+    "date": "2026-12-04",
+    "authors": "Tianhui Liu, Hetian Pang, Xin Zhang",
+    "summary": "Cities continuously evolve across space and time, yet existing urban vision-language models mainly focus on static perception, single-time socioeconomic prediction, or isolated change understanding. T",
+    "link": "https://arxiv.org/abs/2612.07530v1"
    },
    {
-    "title": "Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data",
-    "date": "2026-11-26",
-    "authors": "Yu-Xiang Lin, Hung-yi Lee",
-    "summary": "Recent post-training methods have explored ways to improve the audio understanding of large audio language models, but they typically rely on real audio corpora or external models such as audio synthe",
-    "link": "https://arxiv.org/abs/2611.36734v1"
+    "title": "Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test",
+    "date": "2026-12-04",
+    "authors": "Alejandro de la Fuente Cuesta, Martín García Ortiz, Alex Casadevall Bover",
+    "summary": "Recent work asks whether people can tell humans from LLM-based agents on the basis of text alone, as in a Turing test. In one-on-one exchanges these agents increasingly pass undetected, but in the Col",
+    "link": "https://arxiv.org/abs/2612.07527v1"
    },
    {
-    "title": "Eight weeks of stealth AI persuasion has little effect on political views: A field experiment",
-    "date": "2026-11-26",
-    "authors": "Yamil R. Velez, Julian Nikolovski, Joshua L. Kalla",
-    "summary": "Many fear that artificial intelligence chatbots could undermine democracy by persuading their users, but existing evidence comes largely from survey experiments in which participants are assigned to h",
-    "link": "https://arxiv.org/abs/2611.36730v1"
+    "title": "Vision2Radio: Generalizable Radio Propagation Prediction from Multi-View Images",
+    "date": "2026-12-04",
+    "authors": "Chaozheng Wen, Chenghong Bian, Hongze Chen",
+    "summary": "Predicting radio propagation in a new indoor environment typically requires extensive RF measurements or a detailed scene model with electromagnetic material properties. Multi-view photographs are mor",
+    "link": "https://arxiv.org/abs/2612.07512v1"
    },
    {
-    "title": "Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not",
-    "date": "2026-11-26",
-    "authors": "Libo Sun, Peixiong He, Po-wei Harn",
-    "summary": "Mixture-of-Experts (MoE) models scale through sparse expert routing, but experts process tokens independently. A natural hypothesis is that expert communication (learned topologies, message passing, o",
-    "link": "https://arxiv.org/abs/2611.36726v1"
+    "title": "InterLat: Editable and Composable Reasoning Workspaces with Dependency-Driven Local Re-execution",
+    "date": "2026-12-04",
+    "authors": "Qun Xu, Wenhao Liu",
+    "summary": "Editing a completed reasoning state is hard because a compressed trace has no addressable field: a change forces regeneration or stale values. InterLat represents reasoning as an editable node-level w",
+    "link": "https://arxiv.org/abs/2612.07510v1"
    },
    {
-    "title": "Remembering a Number Without Revealing It: Why Chat and Voice Assistants Cannot Host Bulls-and-Cows and a Commit-Score-Reveal Fix",
-    "date": "2026-11-26",
-    "authors": "Uygar Ege Kocakir, H. Fatih Ugurdag",
-    "summary": "Asked to \"come up with a five-digit number\" and score guesses in Bulls-and-Cows (Mastermind-style feedback such as +2 -1), conversational assistants fail at a task that is trivial for a person. In fiv",
-    "link": "https://arxiv.org/abs/2611.36717v1"
+    "title": "CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents",
+    "date": "2026-12-04",
+    "authors": "Qun Xu, Wenhao Liu",
+    "summary": "Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires preserving complementary records and the task requi",
+    "link": "https://arxiv.org/abs/2612.07503v1"
    },
    {
-    "title": "AI Crawler Access for AEO and GEO: How Startup Websites Treat AI Search and AI Training Crawlers in robots.txt",
-    "date": "2026-11-26",
-    "authors": "Soroush Mehri, Mojtaba Ebadi, Maziar Gomrokchi",
-    "summary": "AI search crawlers are rarely blocked in the robots.txt files of startup websites, and AI training crawlers are blocked more often, mostly by name. For answer engine optimization (AEO) and generative ",
-    "link": "https://arxiv.org/abs/2611.36714v1"
+    "title": "Three Types of Cost-Aware LLM Routing",
+    "date": "2026-12-04",
+    "authors": "Guannan Lai, Gelin Bian, Jun-Peng Jiang",
+    "summary": "Achieving comparable or higher levels of intelligence with fewer resources is a central goal of cost-aware artificial intelligence. Large language model (LLM) routing offers a simple and economical wa",
+    "link": "https://arxiv.org/abs/2612.07500v1"
    },
    {
-    "title": "Revive What Pays: Evidence-Weighted Net-Gain Revival for Mini-Batch k-Means",
-    "date": "2026-11-26",
-    "authors": "Eyal Weiss",
-    "summary": "Mini-batch k-means algorithms such as e-means periodically move rarely used centers to where they reduce the error more, a step called revival. The strongest rule so far, the cost-based revival propos",
-    "link": "https://arxiv.org/abs/2611.36708v1"
+    "title": "JoyTwin: Acting While Thinking in Real-Time 3D Games",
+    "date": "2026-12-04",
+    "authors": "Xunlan Zhou, Chang Xu, Kaixin Wang",
+    "summary": "Vision-language models (VLMs) have demonstrated strong reasoning capabilities in turn-based interactive settings, but struggle to act in real time. In dynamic 3D games, the game state continues to evo",
+    "link": "https://arxiv.org/abs/2612.07498v1"
    },
    {
-    "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
-    "date": "2026-11-26",
-    "authors": "Litong Liu, Tianxin Wei, Yuanchen Bei",
-    "summary": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunitie",
-    "link": "https://arxiv.org/abs/2611.36706v1"
+    "title": "Just-in-Time Physics Adaptation: Regime-Adaptive PINNs",
+    "date": "2026-12-04",
+    "authors": "Lefei Zhang, Jian Cheng Wong, Chin Chun Ooi",
+    "summary": "Physics-informed learning enforces governing equations as inductive biases in neural models, enabling data-efficient solution of differential equations. Many applications involve parameterized familie",
+    "link": "https://arxiv.org/abs/2612.07495v1"
    },
    {
-    "title": "Diffusion Large Language Models as Judges: Accuracy, Latency and Biases",
-    "date": "2026-11-26",
-    "authors": "Mirko Casu, Sebastiano Battiato, Andrea Cavallaro",
-    "summary": "LLM judges, Large Language Models that evaluate the outputs of other language models, suffer from evaluation biases, such as position and verbosity. Autoregressive LLMs, today's standard, read their i",
-    "link": "https://arxiv.org/abs/2611.36705v1"
+    "title": "Cumulant Neural Networks",
+    "date": "2026-12-04",
+    "authors": "Andrea Cavallo, Elvin Isufi",
+    "summary": "Relational inductive biases encode known structure among data variables into neural networks, improving parameter efficiency and generalization. If these relations are unknown, statistical moments can",
+    "link": "https://arxiv.org/abs/2612.07490v1"
    },
    {
-    "title": "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure",
-    "date": "2026-11-26",
-    "authors": "Soroush Mehri, Mehrdad Mehrbod, Mojtaba Ebadi",
-    "summary": "AI search visibility is now tracked by counting which sources AI answer engines such as ChatGPT, Google AI Overviews and Perplexity cite, often for answer engine optimization (AEO) and generative engi",
-    "link": "https://arxiv.org/abs/2611.36697v1"
+    "title": "Rate, class, and the missing conserved quantity in language models",
+    "date": "2026-12-04",
+    "authors": "Ron Yellin Bergovoy, Yaniv David, Doron Gower",
+    "summary": "A local rule sets a rate; a structural property sets the growth class; improving the rate never changes the class. We state this at three levels and argue that it is the shape of the wall confronting ",
+    "link": "https://arxiv.org/abs/2612.07486v1"
    },
    {
-    "title": "Resolving Multi-Goal Trade-Offs in Single-Pass Decision Models: Selten's Aspiration Adaptation and the Bartleby Refusal",
-    "date": "2026-11-26",
-    "authors": "Simon Hegelich, Habiba Sarhan, Morteza Shahrezaye",
-    "summary": "Single-pass decision models evaluate typed readout heads (choice, noul, score) in one O(1) forward pass. We prove and show empirically that training unconditioned heads under proper scoring rules over",
-    "link": "https://arxiv.org/abs/2611.36690v1"
+    "title": "GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing",
+    "date": "2026-12-04",
+    "authors": "Pius Horn, Janis Keuper",
+    "summary": "Many document parsing models are trained on vast amounts of arXiv papers, yet they still tend to drop content, scramble the reading order, and garble formulas and tables when parsing scientific docume",
+    "link": "https://arxiv.org/abs/2612.07483v1"
    },
    {
-    "title": "Unsupervised learning of physical concepts via causal representation learning",
-    "date": "2026-11-26",
-    "authors": "Callum Duffy, Carl Fredriksson, Michael O'Riordan",
-    "summary": "Identifying the latent causal variables that govern a physical system from raw observational data is a central problem across the sciences. Causal representation learning (CRL) provides a principled f",
-    "link": "https://arxiv.org/abs/2611.36683v1"
+    "title": "Jev-Medical: Evaluating a System-One Model on Medical Multiple-Choice Questions",
+    "date": "2026-12-04",
+    "authors": "Xiangyu Zheng, Jiayi He, Jiaming Deng",
+    "summary": "Medical decisions often require comparing several plausible actions for the same patient. We evaluated Jev using three benchmarks: MedMCQA (Indian medical entrance examinations), MedQA (medical licens",
+    "link": "https://arxiv.org/abs/2612.07479v1"
    }
   ]
  },
@@ -94,53 +94,53 @@
   "libs": [
    {
     "pkg": "openai",
-    "last_month": 382222531,
-    "last_week": 88949681
+    "last_month": 391227592,
+    "last_week": 101268841
    },
    {
     "pkg": "huggingface-hub",
-    "last_month": 296562889,
-    "last_week": 70766423
+    "last_month": 304087374,
+    "last_week": 78516407
    },
    {
     "pkg": "anthropic",
-    "last_month": 208416340,
-    "last_week": 47939329
+    "last_month": 210927201,
+    "last_week": 52889240
    },
    {
     "pkg": "langchain",
-    "last_month": 155200899,
-    "last_week": 36831431
+    "last_month": 157444172,
+    "last_week": 38351995
    },
    {
     "pkg": "transformers",
-    "last_month": 118026000,
-    "last_week": 26135678
+    "last_month": 116406659,
+    "last_week": 29089913
    },
    {
     "pkg": "litellm",
-    "last_month": 104518936,
-    "last_week": 27113031
+    "last_month": 112650166,
+    "last_week": 30402770
    },
    {
     "pkg": "langgraph",
-    "last_month": 59226554,
-    "last_week": 13454141
+    "last_month": 60292060,
+    "last_week": 14975522
    },
    {
     "pkg": "vllm",
-    "last_month": 2848798,
-    "last_week": 743724
+    "last_month": 2815201,
+    "last_week": 663543
    },
    {
     "pkg": "crewai",
-    "last_month": 2467591,
-    "last_week": 559802
+    "last_month": 2464272,
+    "last_week": 588369
    },
    {
     "pkg": "llama-index",
-    "last_month": 1666254,
-    "last_week": 388970
+    "last_month": 1651768,
+    "last_week": 398670
    }
   ]
  }
