@@ -1,196 +1,200 @@
 {
- "collected_at": "2026-12-07T05:24:38",
+ "collected_at": "2026-12-14T11:44:11",
  "hf": {
   "status": "ok:30 sort=trendingScore",
   "tag_freq": {
-   "image-text-to-text": 14,
-   "text-generation": 9,
-   "unknown": 3,
-   "any-to-any": 1,
-   "image-to-video": 1,
-   "image-to-image": 1,
-   "feature-extraction": 1
+   "image-text-to-text": 12,
+   "text-generation": 5,
+   "image-to-image": 2,
+   "automatic-speech-recognition": 2,
+   "image-to-video": 2,
+   "unknown": 2,
+   "text-to-audio": 1,
+   "audio-to-audio": 1,
+   "other": 1,
+   "robotics": 1,
+   "image-to-3d": 1
   },
   "trending": [
    {
     "id": "Qwen/Qwen4-35B-A3B",
     "pipeline": "image-text-to-text",
-    "downloads": 102783,
-    "likes": 5962
-   },
-   {
-    "id": "Amazon-FMR/Ergo",
-    "pipeline": "text-generation",
-    "downloads": 22534,
-    "likes": 2547
+    "downloads": 290818,
+    "likes": 9439
    },
    {
     "id": "unsloth/Qwen4-35B-A3B-GGUF",
     "pipeline": "image-text-to-text",
-    "downloads": 11246009,
-    "likes": 2201
+    "downloads": 28462711,
+    "likes": 3815
    },
    {
-    "id": "baidu/Unlimited-SVG",
+    "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "pipeline": "image-text-to-text",
-    "downloads": 25432,
-    "likes": 2551
-   },
-   {
-    "id": "thinkingmachines/Inkling-2-Mini",
-    "pipeline": "image-text-to-text",
-    "downloads": 350195,
-    "likes": 4062
+    "downloads": 4099129,
+    "likes": 2131
    },
    {
     "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "pipeline": "image-text-to-text",
-    "downloads": 1876298,
-    "likes": 1164
+    "downloads": 10046735,
+    "likes": 3547
    },
    {
-    "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "id": "ideogram-ai/Ideogram-4.6-dev",
+    "pipeline": "image-to-image",
+    "downloads": 6432,
+    "likes": 1044
+   },
+   {
+    "id": "CohereLabs/cohere-transcribe-2.0",
+    "pipeline": "automatic-speech-recognition",
+    "downloads": 26424,
+    "likes": 987
+   },
+   {
+    "id": "Nanbeige/Nanbeige4.3-3B",
     "pipeline": "text-generation",
+    "downloads": 10420,
+    "likes": 1496
+   },
+   {
+    "id": "ACE-Music/ACE-Music-V1-Flash",
+    "pipeline": "text-to-audio",
+    "downloads": 3428,
+    "likes": 654
+   },
+   {
+    "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+    "pipeline": "image-to-image",
+    "downloads": 267159,
+    "likes": 853
+   },
+   {
+    "id": "ukisai/Swift-Qwen4-35B-A3B",
+    "pipeline": "image-text-to-text",
+    "downloads": 2184,
+    "likes": 449
+   },
+   {
+    "id": "GensPI/Vidu-S3",
+    "pipeline": "image-to-video",
     "downloads": 0,
-    "likes": 623
+    "likes": 679
    },
    {
-    "id": "google/cellgemma-e4b",
-    "pipeline": "text-generation",
-    "downloads": 14517,
-    "likes": 666
-   },
-   {
-    "id": "Qwen/Qwen4-35B-A3B-FP8",
+    "id": "baidu/Unlimited-SVG",
     "pipeline": "image-text-to-text",
-    "downloads": 62978,
-    "likes": 592
-   },
-   {
-    "id": "google/medgemma-2-26B-A4B-it",
-    "pipeline": "image-text-to-text",
-    "downloads": 5446,
-    "likes": 507
-   },
-   {
-    "id": "strata-engine/Qwen4-35B-A3B-Strata",
-    "pipeline": "text-generation",
-    "downloads": 593545,
-    "likes": 343
-   },
-   {
-    "id": "openbmb/MiniCPM5-15B-A2.5B",
-    "pipeline": "text-generation",
-    "downloads": 11332,
-    "likes": 914
-   },
-   {
-    "id": "ibm-granite/granite-docling-v2-2b",
-    "pipeline": "image-text-to-text",
-    "downloads": 12872,
-    "likes": 727
-   },
-   {
-    "id": "sliderforthewin/Looped-Qwen4-35B-A3B",
-    "pipeline": "unknown",
-    "downloads": 0,
-    "likes": 280
-   },
-   {
-    "id": "google/medgemma-2-E4B-it",
-    "pipeline": "any-to-any",
-    "downloads": 4575,
-    "likes": 357
-   },
-   {
-    "id": "black-forest-labs/flung-8b",
-    "pipeline": "text-generation",
-    "downloads": 1456,
-    "likes": 299
+    "downloads": 40463,
+    "likes": 3264
    },
    {
     "id": "Lightricks/LTX-2.5",
     "pipeline": "image-to-video",
-    "downloads": 3151674,
-    "likes": 14515
+    "downloads": 3249537,
+    "likes": 15538
    },
    {
-    "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+    "id": "google/magenta-realtime-3",
+    "pipeline": "audio-to-audio",
+    "downloads": 14969,
+    "likes": 474
+   },
+   {
+    "id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
     "pipeline": "image-text-to-text",
-    "downloads": 4712,
-    "likes": 411
+    "downloads": 863786,
+    "likes": 499
    },
    {
-    "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-    "pipeline": "text-generation",
-    "downloads": 228587,
-    "likes": 772
-   },
-   {
-    "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "pipeline": "text-generation",
-    "downloads": 1163594,
-    "likes": 1364
-   },
-   {
-    "id": "kandinskylab/Kandinsky-ImageSR-2.0",
-    "pipeline": "image-to-image",
-    "downloads": 10023,
-    "likes": 1184
-   },
-   {
-    "id": "mistralai/Mistral-Multimodal-Embed-1B",
-    "pipeline": "feature-extraction",
-    "downloads": 7498,
-    "likes": 752
-   },
-   {
-    "id": "LumineResearch/Lumine2",
+    "id": "thinkingmachines/Inkling-2-Mini-Base",
     "pipeline": "image-text-to-text",
-    "downloads": 3086,
-    "likes": 504
-   },
-   {
-    "id": "poseljacob/Inkling-2-Mini-tweet-v5",
-    "pipeline": "unknown",
-    "downloads": 0,
-    "likes": 583
-   },
-   {
-    "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
-    "pipeline": "image-text-to-text",
-    "downloads": 88533,
-    "likes": 382
+    "downloads": 3052,
+    "likes": 320
    },
    {
     "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
     "pipeline": "image-text-to-text",
-    "downloads": 777324,
-    "likes": 287
+    "downloads": 5609525,
+    "likes": 1177
    },
    {
-    "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
-    "pipeline": "unknown",
-    "downloads": 0,
-    "likes": 398
+    "id": "CohereLabs/cohere-transcribe-2.0-nano",
+    "pipeline": "automatic-speech-recognition",
+    "downloads": 20163,
+    "likes": 537
    },
    {
-    "id": "PaddlePaddle/PaddleOCR-VL-1.8",
-    "pipeline": "image-text-to-text",
-    "downloads": 19160,
-    "likes": 531
-   },
-   {
-    "id": "Qwen/Qwen3.8-27B",
-    "pipeline": "image-text-to-text",
-    "downloads": 4305162,
-    "likes": 21117
-   },
-   {
-    "id": "OpenUncensored/Ergo-Uncensored",
+    "id": "Amazon-FMR/Ergo",
     "pipeline": "text-generation",
-    "downloads": 3420,
-    "likes": 406
+    "downloads": 51784,
+    "likes": 3152
+   },
+   {
+    "id": "Cloudflare/clef-2",
+    "pipeline": "image-text-to-text",
+    "downloads": 853,
+    "likes": 264
+   },
+   {
+    "id": "facebook/universal-brain-base",
+    "pipeline": "unknown",
+    "downloads": 35262,
+    "likes": 384
+   },
+   {
+    "id": "BILGEM-AI/Bilge-9B-base",
+    "pipeline": "text-generation",
+    "downloads": 4594,
+    "likes": 426
+   },
+   {
+    "id": "thinkingmachines/Inkling-2-Mini",
+    "pipeline": "image-text-to-text",
+    "downloads": 468384,
+    "likes": 4399
+   },
+   {
+    "id": "jesdga/Qwen4-35B-A3B-Basalt",
+    "pipeline": "unknown",
+    "downloads": 3858702,
+    "likes": 775
+   },
+   {
+    "id": "weightspacelabs/theta-3B",
+    "pipeline": "other",
+    "downloads": 4009,
+    "likes": 446
+   },
+   {
+    "id": "strata-engine/Qwen4-35B-A3B-Strata",
+    "pipeline": "text-generation",
+    "downloads": 1772063,
+    "likes": 995
+   },
+   {
+    "id": "SteelmanLabs/Dexter-1-0.8B",
+    "pipeline": "robotics",
+    "downloads": 944,
+    "likes": 277
+   },
+   {
+    "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+    "pipeline": "text-generation",
+    "downloads": 428154,
+    "likes": 1660
+   },
+   {
+    "id": "facebook/grog3d",
+    "pipeline": "image-to-3d",
+    "downloads": 572,
+    "likes": 295
+   },
+   {
+    "id": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
+    "pipeline": "image-text-to-text",
+    "downloads": 1042437,
+    "likes": 515
    }
   ]
  },
@@ -212,32 +216,12 @@
   "hot_ai_stories": [
    {
     "title": "I quit big tech to build with AI",
-    "points": 879,
+    "points": 891,
     "url": "https://drawsolve.com/blog/building-with-ai"
    },
    {
     "title": "Ask HN: What are the most useful, concrete AI skills to independently learn?",
     "points": 96,
-    "url": null
-   },
-   {
-    "title": "Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app",
-    "points": 168,
-    "url": "https://momentic.ai/"
-   },
-   {
-    "title": "Launch HN: Kino AI (YC S23) – AI media manager and video editor",
-    "points": 112,
-    "url": null
-   },
-   {
-    "title": "Launch HN: Rivet (YC W23) – Scale and Orchestrate Agents on S3",
-    "points": 123,
-    "url": "https://github.com/rivet-dev/rivet"
-   },
-   {
-    "title": "Launch HN: Versine (YC F26) – MCP to send and receive money",
-    "points": 112,
     "url": null
    }
   ],

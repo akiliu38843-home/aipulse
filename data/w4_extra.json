@@ -1,91 +1,91 @@
 {
- "collected_at": "2026-12-07T05:24:40",
+ "collected_at": "2026-12-14T11:44:12",
  "arxiv": {
   "status": "ok:12",
   "papers": [
    {
-    "title": "UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing",
-    "date": "2026-12-04",
-    "authors": "Tianhui Liu, Hetian Pang, Xin Zhang",
-    "summary": "Cities continuously evolve across space and time, yet existing urban vision-language models mainly focus on static perception, single-time socioeconomic prediction, or isolated change understanding. T",
-    "link": "https://arxiv.org/abs/2612.07530v1"
+    "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+    "date": "2026-12-11",
+    "authors": "Qinpei Luo, Ruichun Ma, Xinyu Zhang",
+    "summary": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineer",
+    "link": "https://arxiv.org/abs/2612.19037v1"
    },
    {
-    "title": "Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test",
-    "date": "2026-12-04",
-    "authors": "Alejandro de la Fuente Cuesta, Martín García Ortiz, Alex Casadevall Bover",
-    "summary": "Recent work asks whether people can tell humans from LLM-based agents on the basis of text alone, as in a Turing test. In one-on-one exchanges these agents increasingly pass undetected, but in the Col",
-    "link": "https://arxiv.org/abs/2612.07527v1"
+    "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+    "date": "2026-12-11",
+    "authors": "Sara Pieri, Paul Pacaud, Josef Sivic",
+    "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adap",
+    "link": "https://arxiv.org/abs/2612.19034v1"
    },
    {
-    "title": "Vision2Radio: Generalizable Radio Propagation Prediction from Multi-View Images",
-    "date": "2026-12-04",
-    "authors": "Chaozheng Wen, Chenghong Bian, Hongze Chen",
-    "summary": "Predicting radio propagation in a new indoor environment typically requires extensive RF measurements or a detailed scene model with electromagnetic material properties. Multi-view photographs are mor",
-    "link": "https://arxiv.org/abs/2612.07512v1"
+    "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+    "date": "2026-12-11",
+    "authors": "Yining Yuan, Weiru Liu, Nirav Ajmeri",
+    "summary": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalise",
+    "link": "https://arxiv.org/abs/2612.19031v1"
    },
    {
-    "title": "InterLat: Editable and Composable Reasoning Workspaces with Dependency-Driven Local Re-execution",
-    "date": "2026-12-04",
-    "authors": "Qun Xu, Wenhao Liu",
-    "summary": "Editing a completed reasoning state is hard because a compressed trace has no addressable field: a change forces regeneration or stale values. InterLat represents reasoning as an editable node-level w",
-    "link": "https://arxiv.org/abs/2612.07510v1"
+    "title": "EigenMark : Robust and Undetectable Image Watermarking",
+    "date": "2026-12-11",
+    "authors": "Syamantak Kumar, Brian Jiang, Noah Golowich",
+    "summary": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered late",
+    "link": "https://arxiv.org/abs/2612.19030v1"
    },
    {
-    "title": "CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents",
-    "date": "2026-12-04",
-    "authors": "Qun Xu, Wenhao Liu",
-    "summary": "Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires preserving complementary records and the task requi",
-    "link": "https://arxiv.org/abs/2612.07503v1"
+    "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+    "date": "2026-12-11",
+    "authors": "Daniel Sanchez, Tolga Birdal, Stefanos Zafeiriou",
+    "summary": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in dat",
+    "link": "https://arxiv.org/abs/2612.19029v1"
    },
    {
-    "title": "Three Types of Cost-Aware LLM Routing",
-    "date": "2026-12-04",
-    "authors": "Guannan Lai, Gelin Bian, Jun-Peng Jiang",
-    "summary": "Achieving comparable or higher levels of intelligence with fewer resources is a central goal of cost-aware artificial intelligence. Large language model (LLM) routing offers a simple and economical wa",
-    "link": "https://arxiv.org/abs/2612.07500v1"
+    "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+    "date": "2026-12-11",
+    "authors": "Jenny Kunz",
+    "summary": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendere",
+    "link": "https://arxiv.org/abs/2612.19027v1"
    },
    {
-    "title": "JoyTwin: Acting While Thinking in Real-Time 3D Games",
-    "date": "2026-12-04",
-    "authors": "Xunlan Zhou, Chang Xu, Kaixin Wang",
-    "summary": "Vision-language models (VLMs) have demonstrated strong reasoning capabilities in turn-based interactive settings, but struggle to act in real time. In dynamic 3D games, the game state continues to evo",
-    "link": "https://arxiv.org/abs/2612.07498v1"
+    "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+    "date": "2026-12-11",
+    "authors": "Dheeraj Vattikonda, Michael Noukhovitch, Haolun Wu",
+    "summary": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful fo",
+    "link": "https://arxiv.org/abs/2612.19026v1"
    },
    {
-    "title": "Just-in-Time Physics Adaptation: Regime-Adaptive PINNs",
-    "date": "2026-12-04",
-    "authors": "Lefei Zhang, Jian Cheng Wong, Chin Chun Ooi",
-    "summary": "Physics-informed learning enforces governing equations as inductive biases in neural models, enabling data-efficient solution of differential equations. Many applications involve parameterized familie",
-    "link": "https://arxiv.org/abs/2612.07495v1"
+    "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+    "date": "2026-12-11",
+    "authors": "Guoyue Xu, Renzheng Zhang, Yuhan Liu",
+    "summary": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, ",
+    "link": "https://arxiv.org/abs/2612.19022v1"
    },
    {
-    "title": "Cumulant Neural Networks",
-    "date": "2026-12-04",
-    "authors": "Andrea Cavallo, Elvin Isufi",
-    "summary": "Relational inductive biases encode known structure among data variables into neural networks, improving parameter efficiency and generalization. If these relations are unknown, statistical moments can",
-    "link": "https://arxiv.org/abs/2612.07490v1"
+    "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+    "date": "2026-12-11",
+    "authors": "João Viterbo Vieira, José P. Carvalho, A. Pedro Aguiar",
+    "summary": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and the",
+    "link": "https://arxiv.org/abs/2612.19018v1"
    },
    {
-    "title": "Rate, class, and the missing conserved quantity in language models",
-    "date": "2026-12-04",
-    "authors": "Ron Yellin Bergovoy, Yaniv David, Doron Gower",
-    "summary": "A local rule sets a rate; a structural property sets the growth class; improving the rate never changes the class. We state this at three levels and argue that it is the shape of the wall confronting ",
-    "link": "https://arxiv.org/abs/2612.07486v1"
+    "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+    "date": "2026-12-11",
+    "authors": "Sabrina Reguyal, Noah D. Goodman",
+    "summary": "Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-",
+    "link": "https://arxiv.org/abs/2612.19017v1"
    },
    {
-    "title": "GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing",
-    "date": "2026-12-04",
-    "authors": "Pius Horn, Janis Keuper",
-    "summary": "Many document parsing models are trained on vast amounts of arXiv papers, yet they still tend to drop content, scramble the reading order, and garble formulas and tables when parsing scientific docume",
-    "link": "https://arxiv.org/abs/2612.07483v1"
+    "title": "SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks",
+    "date": "2026-12-11",
+    "authors": "Jianyao Yin, Luca Arnaboldi, Pascal Berrang",
+    "summary": "Existing backdoor attack evaluation paradigms primarily analyze the relationship among attack success rate, poisoning rate, and perturbation intensity, while largely overlooking the sample-specificity",
+    "link": "https://arxiv.org/abs/2612.19015v1"
    },
    {
-    "title": "Jev-Medical: Evaluating a System-One Model on Medical Multiple-Choice Questions",
-    "date": "2026-12-04",
-    "authors": "Xiangyu Zheng, Jiayi He, Jiaming Deng",
-    "summary": "Medical decisions often require comparing several plausible actions for the same patient. We evaluated Jev using three benchmarks: MedMCQA (Indian medical entrance examinations), MedQA (medical licens",
-    "link": "https://arxiv.org/abs/2612.07479v1"
+    "title": "L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse",
+    "date": "2026-12-11",
+    "authors": "Lidiia Shchichko, Satyaveer S. Chauhan, Erick Delage",
+    "summary": "We propose a learning framework for families of two-stage stochastic programs (2SP) with binary first-stage decisions and continuous recourse. Rather than fitting the recourse value at sampled decisio",
+    "link": "https://arxiv.org/abs/2612.18998v1"
    }
   ]
  },
@@ -94,53 +94,53 @@
   "libs": [
    {
     "pkg": "openai",
-    "last_month": 391227592,
-    "last_week": 101268841
+    "last_month": 400801073,
+    "last_week": 98334421
    },
    {
     "pkg": "huggingface-hub",
-    "last_month": 304087374,
-    "last_week": 78516407
+    "last_month": 312932249,
+    "last_week": 77103312
    },
    {
     "pkg": "anthropic",
-    "last_month": 210927201,
-    "last_week": 52889240
+    "last_month": 214468517,
+    "last_week": 53025913
    },
    {
     "pkg": "langchain",
-    "last_month": 157444172,
-    "last_week": 38351995
-   },
-   {
-    "pkg": "transformers",
-    "last_month": 116406659,
-    "last_week": 29089913
+    "last_month": 165178915,
+    "last_week": 42959532
    },
    {
     "pkg": "litellm",
-    "last_month": 112650166,
-    "last_week": 30402770
+    "last_month": 120059630,
+    "last_week": 31067312
+   },
+   {
+    "pkg": "transformers",
+    "last_month": 116358020,
+    "last_week": 27141349
    },
    {
     "pkg": "langgraph",
-    "last_month": 60292060,
-    "last_week": 14975522
+    "last_month": 61633433,
+    "last_week": 15413444
    },
    {
     "pkg": "vllm",
-    "last_month": 2815201,
-    "last_week": 663543
+    "last_month": 2989615,
+    "last_week": 746075
    },
    {
     "pkg": "crewai",
-    "last_month": 2464272,
-    "last_week": 588369
+    "last_month": 2446016,
+    "last_week": 575310
    },
    {
     "pkg": "llama-index",
-    "last_month": 1651768,
-    "last_week": 398670
+    "last_month": 1617098,
+    "last_week": 364985
    }
   ]
  }

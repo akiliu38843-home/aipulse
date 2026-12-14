@@ -1,10 +1,6 @@
 {
- "as_of": "2026-12-07",
+ "as_of": "2026-12-14",
  "foresight": [
-  {
-   "theme": "AI Agents/编排",
-   "sources": 4
-  },
   {
    "theme": "RAG",
    "sources": 4
@@ -18,7 +14,7 @@
    "sources": 3
   },
   {
-   "theme": "AI安全/Responsible AI",
+   "theme": "AI Agents/编排",
    "sources": 2
   }
  ],
@@ -52,21 +48,20 @@
   "source": "W1 (2026-05-19, 63 岗样本中 22 个有 yearly salary)"
  },
  "salary_this_week_snapshot": {
-  "median_k": 134,
+  "median_k": 131,
   "n": 23,
   "note": "本周样本量不稳，仅辅助参考；以 salary baseline 为准"
  },
  "top_employers": [
   "OpenSesame",
-  "Infinitech",
-  "Booz Allen Hamilton",
-  "SCP Health",
-  "CrowdStrike"
+  "AGISTECH",
+  "Damar Services, Inc.",
+  "Advia Credit Union",
+  "Tarpon Health"
  ],
  "target_roles": [
   "AI Engineer",
-  "ML Engineer",
-  "Machine Learning Engineer"
+  "ML Engineer"
  ],
- "ai_jobs_total": 45
+ "ai_jobs_total": 35
 }

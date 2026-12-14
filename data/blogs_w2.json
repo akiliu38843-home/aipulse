@@ -1,12 +1,12 @@
 {
- "collected_at": "2026-12-07T05:24:32",
+ "collected_at": "2026-12-14T11:44:06",
  "source_status": {
   "Simon Willison": "ok:8",
   "Lilian Weng": "ok:0",
   "Sebastian Raschka": "ok:4",
   "HuggingFace Blog": "ok:8",
   "Chip Huyen": "ok:0",
-  "Eugene Yan": "ok:1",
+  "Eugene Yan": "ok:2",
   "Jay Alammar": "ok:0",
   "Berkeley BAIR": "ok:5",
   "The Gradient": "ok:0",
@@ -19,59 +19,66 @@
  "items": [
   {
    "source": "Simon Willison",
-   "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-   "date": "2026-12-06",
-   "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more about the plugin in the datasette-apps README . Tags: datasette , datasette-apps",
-   "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "date": "2026-12-13",
+   "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Tags: youtube , shot-scraper , coding-agents",
+   "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
   },
   {
    "source": "Simon Willison",
-   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-   "date": "2026-12-05",
-   "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've ",
-   "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "date": "2026-12-13",
+   "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination: Astra ",
+   "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
   },
   {
    "source": "Simon Willison",
-   "title": "datasette-llm 0.2a0",
-   "date": "2026-12-05",
-   "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , l",
-   "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "date": "2026-12-12",
+   "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documentation on Datasette's approach to authentication and permissions. Tags: youtube , datasette , bluesk",
+   "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
   },
   {
    "source": "Simon Willison",
-   "title": "Quoting Joint statement from OpenAI and Anthropic",
-   "date": "2026-12-05",
-   "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s rece",
-   "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+   "title": "datasette-auth-atproto 0.1",
+   "date": "2026-12-12",
+   "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that there's no setup required . If you want to do OAuth with a provider like GitHub or Google you have to",
+   "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
   },
   {
    "source": "Simon Willison",
-   "title": "Quoting Lawrence Lessig",
-   "date": "2026-12-05",
-   "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless ar",
-   "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
+   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+   "date": "2026-12-11",
+   "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data. Tags: sqlite , youtube , graphql , dataset",
+   "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
   },
   {
    "source": "Simon Willison",
-   "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-   "date": "2026-12-04",
-   "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python , datasette , datasette-lite , psf , podcast-appearances , datasette-agent",
-   "link": "https://simonwillison.net/2026/Dec/4/talk-python/"
+   "title": "GPT-6.3 Astra",
+   "date": "2026-12-11",
+   "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notabl",
+   "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
   },
   {
    "source": "Simon Willison",
-   "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-   "date": "2026-12-04",
-   "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags: youtube , datasette , webassembly , pyodide , datasette-lite",
-   "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/"
+   "title": "datasette-graphql 3.2a0",
+   "date": "2026-12-11",
+   "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+   "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
   },
   {
    "source": "Simon Willison",
-   "title": "November sponsors-only newsletter",
-   "date": "2026-12-04",
-   "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter",
-   "link": "https://simonwillison.net/2026/Dec/4/november/"
+   "title": "Unpatched critical vulnerabilities in orjson",
+   "date": "2026-12-11",
+   "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the software or libraries you use depend on orjson . According to gitranks it's the 155th most popular package on PyPI, with 227 million monthly downloads. Dependent",
+   "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
+  },
+  {
+   "source": "Sebastian Raschka",
+   "title": "How US and Chinese LLMs Build on Each Other",
+   "date": "2026-12-12",
+   "summary": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+   "link": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
   },
   {
    "source": "Sebastian Raschka",
@@ -95,67 +102,67 @@
    "link": "https://magazine.sebastianraschka.com/p/classifier-history-and-jev"
   },
   {
-   "source": "Sebastian Raschka",
-   "title": "GPT-6 Astra, Looped Transformers, and Hidden Reasoning",
-   "date": "2026-09-09",
-   "summary": "A Look at Recurrent Depth, Hidden Chains of Thought, and Recent Research on Looping Transformer Blocks",
-   "link": "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and"
+   "source": "HuggingFace Blog",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "date": "2026-12-11",
+   "summary": "",
+   "link": "https://huggingface.co/blog/training-swarms-part-2"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "Ash: a leading Physical AI model built for the edge",
-   "date": "2026-12-04",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "date": "2026-12-11",
    "summary": "",
-   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+   "link": "https://huggingface.co/blog/hf-s3ream"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "date": "2026-12-04",
+   "title": "The Open Data Behind Nemotron Models",
+   "date": "2026-12-10",
    "summary": "",
-   "link": "https://huggingface.co/blog/qwen4"
+   "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-   "date": "2026-12-03",
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "date": "2026-12-10",
    "summary": "",
-   "link": "https://huggingface.co/blog/allenai/molmo3"
+   "link": "https://huggingface.co/blog/allenai/google-cloud-neurips"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-   "date": "2026-12-03",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "date": "2026-12-10",
    "summary": "",
-   "link": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+   "link": "https://huggingface.co/blog/qvac/transcribepsy2"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-   "date": "2026-12-02",
+   "title": "Phonon TTS now speaks 15 languages",
+   "date": "2026-12-10",
    "summary": "",
-   "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+   "link": "https://huggingface.co/blog/phonon-15-languages"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "Voice Code Bench joins the Open ASR Leaderboard",
-   "date": "2026-12-02",
+   "title": "Accelerating Color’s beta development with open models",
+   "date": "2026-12-10",
    "summary": "",
-   "link": "https://huggingface.co/blog/voice-code-bench"
+   "link": "https://huggingface.co/blog/color-speech"
   },
   {
    "source": "HuggingFace Blog",
-   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-   "date": "2026-12-01",
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "date": "2026-12-10",
    "summary": "",
-   "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+   "link": "https://huggingface.co/blog/evaleval-eu-ai-office"
   },
   {
-   "source": "HuggingFace Blog",
-   "title": "State of Open Source on Hugging Face: Fall 2026",
-   "date": "2026-11-30",
-   "summary": "",
-   "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+   "source": "Eugene Yan",
+   "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+   "date": "2026-12-12",
+   "summary": "The nuance behind an aggregated eval score, and where evals go next.",
+   "link": "https://eugeneyan.com/speaking/neurips-2026"
   },
   {
    "source": "Eugene Yan",
@@ -201,59 +208,73 @@
   },
   {
    "source": "OpenAI News",
-   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "date": "2026-12-05",
-   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+   "title": "Introducing GPT‑6.3 Astra",
+   "date": "2026-12-11",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra"
   },
   {
    "source": "OpenAI News",
-   "title": "Expanding AI access for California’s public servants",
-   "date": "2026-12-04",
-   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-   "link": "https://openai.com/index/expanding-ai-access-california-government"
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "date": "2026-12-11",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "link": "https://openai.com/business/customer-stories/mozilla-firefox-security"
   },
   {
    "source": "OpenAI News",
-   "title": "Sierra completes 3 months of work in 2 days with Codex",
-   "date": "2026-12-04",
-   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-   "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+   "title": "Investing in San Francisco",
+   "date": "2026-12-10",
+   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+   "link": "https://openai.com/index/investing-in-san-francisco-housing"
   },
   {
    "source": "OpenAI News",
-   "title": "How we measure alignment",
-   "date": "2026-12-03",
-   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-   "link": "https://openai.com/index/how-we-measure-alignment"
+   "title": "Honoring human rights defenders",
+   "date": "2026-12-10",
+   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+   "link": "https://openai.com/index/honoring-human-rights-defenders"
   },
   {
    "source": "OpenAI News",
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "date": "2026-12-03",
-   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-   "link": "https://openai.com/business/customer-stories/intuit"
+   "title": "Additional privacy information for Australian users",
+   "date": "2026-12-10",
+   "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "link": "https://openai.com/policies/au-privacy-information"
   },
   {
    "source": "OpenAI News",
-   "title": "Pillsbury is rethinking access to its collective legal knowledge",
-   "date": "2026-12-03",
-   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-   "link": "https://openai.com/business/customer-stories/pillsbury"
+   "title": "Reconstructing molecular structures with AI",
+   "date": "2026-12-10",
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+   "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
   },
   {
    "source": "OpenAI News",
-   "title": "The demand for frontier intelligence",
-   "date": "2026-12-02",
-   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "link": "https://openai.com/index/the-demand-for-frontier-intelligence"
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "date": "2026-12-09",
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "link": "https://openai.com/index/violence-interventions-in-chatgpt"
   },
   {
    "source": "OpenAI News",
-   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "date": "2026-12-02",
-   "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-   "link": "https://openai.com/business/customer-stories/leave-a-nest"
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "date": "2026-12-09",
+   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "link": "https://openai.com/index/mazda-openai-automotive-design-astra"
+  },
+  {
+   "source": "Google Research",
+   "title": "10 years: From a landmark paper to one million AI eye screenings",
+   "date": "2026-12-11",
+   "summary": "Health & Bioscience",
+   "link": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/"
+  },
+  {
+   "source": "Google Research",
+   "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+   "date": "2026-12-08",
+   "summary": "Climate & Sustainability",
+   "link": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
   },
   {
    "source": "Google Research",
@@ -296,20 +317,6 @@
    "date": "2026-11-20",
    "summary": "Generative AI",
    "link": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/"
-  },
-  {
-   "source": "Google Research",
-   "title": "A game you cannot win unless you have a quantum computer",
-   "date": "2026-11-19",
-   "summary": "Quantum",
-   "link": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/"
-  },
-  {
-   "source": "Google Research",
-   "title": "Advancing science & engineering with Antigravity’s /teamwork",
-   "date": "2026-11-13",
-   "summary": "Education Innovation",
-   "link": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/"
   }
  ]
 }
